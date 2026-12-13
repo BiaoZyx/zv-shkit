@@ -1,12 +1,12 @@
-# tools
+# zv-shkit
 
-一组 POSIX sh 小工具。每个脚本独立可执行，也可被 `source` 当函数库。
+POSIX shell kit — 一组单文件、零依赖、BSD 风格的 shell 小工具。
 
 ## 安装
 
-    git clone <repo> ~/tools
-    export PATH="$HOME/tools/bin:$PATH"      # 写进 ~/.profile 或 ~/.zshrc
-    chmod +x ~/tools/bin/*
+    ./install.sh                    # 装到 ~/.local
+    ./install.sh -f ~/.profile      # 同时追加 PATH + source 段
+    ./install.sh -u                 # 卸载
 
 ## 命令
 
